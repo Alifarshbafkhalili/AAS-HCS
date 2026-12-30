@@ -1,0 +1,135 @@
+﻿AAS-HCS PROPRIETARY LICENSE
+Copyright (c) 2026 Ali Farshbaf Khalili. All rights reserved.
+
+Project: AAS-HCS
+Rights Holder: Ali Farshbaf Khalili
+Organization: Farabod Gostaran Atlas Accelerator
+Contact: alifarshbafkhalili@gmail.com
+
+1. OWNERSHIP
+
+AAS-HCS, including its source code, architecture, algorithms, documentation,
+designs, structure, and associated materials, is the proprietary intellectual
+work of Ali Farshbaf Khalili, developed under the name of Farabod Gostaran
+Atlas Accelerator.
+
+All rights are reserved unless expressly granted in writing by the rights
+holder.
+
+2. PUBLIC ACCESS DOES NOT GRANT A LICENSE
+
+Making this repository publicly accessible on GitHub is solely for project
+visibility, inspection, reference, and acknowledgment.
+
+Public access does not grant any right or permission to use, execute,
+reproduce, copy, modify, adapt, distribute, publish, sublicense,
+commercialize, integrate, deploy, or otherwise exploit any part of AAS-HCS.
+
+3. PRIOR WRITTEN AUTHORIZATION REQUIRED
+
+Any use of AAS-HCS requires prior explicit written authorization from
+Ali Farshbaf Khalili.
+
+This requirement applies to all forms of use, including but not limited to:
+
+- Personal, educational, academic, and research use.
+- Running, testing, benchmarking, or evaluating the software.
+- Reproducing, copying, or redistributing source code or components.
+- Modifying, extending, adapting, or creating derivative works.
+- Integrating the software into other systems, products, or services.
+- Industrial, organizational, governmental, or commercial deployment.
+
+No permission is granted by implication, publication, repository access,
+or citation.
+
+4. MANDATORY ATTRIBUTION
+
+Every use specifically authorized in writing must clearly acknowledge both
+the rights holder and the organization.
+
+The following attribution must be retained and displayed in the relevant
+software, documentation, reports, presentations, and other authorized outputs:
+
+English:
+"Developed by Farabod Gostaran Atlas Accelerator - Ali Farshbaf Khalili."
+
+Persian:
+"توسعه‌یافته توسط شتاب‌دهنده فرا بُعد گستران اطلس - علی فرشباف خلیلی"
+
+Attribution is mandatory but does not replace the requirement for prior
+written authorization.
+
+5. ACADEMIC AND TECHNICAL CITATION
+
+Any academic paper, technical report, publication, presentation, or research
+output based on an authorized use of AAS-HCS must cite AAS-HCS as a reference
+and acknowledge its creator and developing organization.
+
+The citation must identify the software version and, where applicable,
+the simulation seed and configuration used.
+
+Citation does not independently grant permission to use the software.
+
+6. MODIFICATION, DERIVATIVE WORKS, AND CONTRIBUTIONS
+
+Modification, adaptation, extension, integration, or creation of derivative
+works is prohibited without prior written authorization.
+
+Submitting contributions, patches, pull requests, or other materials does not
+automatically grant permission to incorporate or distribute them. Such
+contributions require prior agreement with the rights holder.
+
+No modified or derivative version may be represented as an officially
+authorized AAS-HCS release without written approval.
+
+7. REDISTRIBUTION AND COMMERCIAL USE
+
+Redistribution, sublicensing, resale, hosting, commercial exploitation, or
+distribution of original or modified versions is prohibited without explicit
+written authorization.
+
+Industrial, commercial, governmental, institutional, and production
+deployments require separate written agreements defining the permitted scope
+and conditions of use.
+
+8. PROJECT NAME AND ORGANIZATIONAL IDENTITY
+
+The names "AAS-HCS", "Ali Farshbaf Khalili", and "Farabod Gostaran Atlas
+Accelerator", as well as their associated identities and representations,
+must not be used to imply endorsement, partnership, certification, or
+official affiliation without prior written authorization.
+
+9. SEPARATE RIGHTS OF AAS-PRO
+
+AAS-Pro is a separate project and remains subject to its own intellectual
+property rights and licensing terms.
+
+This license does not grant any rights to AAS-Pro or any of its source code,
+components, or related materials.
+
+10. NO WARRANTY
+
+AAS-HCS is provided on an "AS IS" basis for public inspection. No warranty,
+express or implied, is provided regarding its operation, accuracy,
+reliability, fitness for a particular purpose, or results.
+
+To the maximum extent permitted by applicable law, the rights holder shall
+not be liable for damages arising from unauthorized access, use, or reliance
+on the software.
+
+11. PERMISSION REQUESTS
+
+All requests for authorization, licensing, collaboration, research use,
+modification, integration, or commercial deployment must be submitted to:
+
+Ali Farshbaf Khalili
+Farabod Gostaran Atlas Accelerator
+Email: alifarshbafkhalili@gmail.com
+
+Written authorization must explicitly define the permitted activities and
+applicable conditions.
+
+ALL RIGHTS RESERVED.
+
+No rights are granted except those expressly authorized in writing by the
+rights holder.

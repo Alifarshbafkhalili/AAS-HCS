@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software in your research, please cite it as below
+  (required by the AAS-HCS Core Edition License, clauses 2 and 7).
+title: 'AAS-HCS Core: an Adaptive Agent-based Human Complex Systems simulator'
+authors:
+  - family-names: Farshbaf Khalili
+    given-names: Ali
+    email: alifarshbafkhalili@gmail.com
+    affiliation: Farab'ad Goshtaran-e Atlas Accelerator (Atlas Trans-Dimensional Expansion Accelerator)
+type: software
+version: 0.1.0
+date-released: '2026-12-31'
+license: LicenseRef-AASHCSCoreEdition
+repository-code: 'https://github.com/alifarshbafkhalili/AAS-HCS'
+contact:
+  - family-names: Farshbaf Khalili
+    given-names: Ali
+    email: alifarshbafkhalili@gmail.com
+keywords:
+  - agent-based modeling
+  - computational social science
+  - computational demography
+  - population dynamics
+  - event sourcing
+  - genealogy
+  - multi-agent systems
+  - complex adaptive systems
+abstract: >-
+  AAS-HCS Core 0.1 is an agent-based human-society simulator providing
+  permanent individual identity (UUID + never-reused display ids), a
+  full lifecycle (birth, marriage, widowhood, divorce, death, optional
+  migration), an append-only event-sourced history from which the whole
+  population ledger can be rebuilt, validated genealogy, standard
+  demography (age-specific fertility, Gompertz-Makeham mortality), a
+  fail-loud population balance invariant, deterministic replay by seed,
+  and an independent Leslie-matrix calibration check built from the
+  run's realized rates. Core 0.1 is the Phase-1 foundation of the
+  AAS-HCS roadmap; coordination via the AAS-Pro engine is planned for
+  Phase 3 behind an explicit adapter contract.
+related-identifiers:
+  - type: software
+    relation: depends-on
+    description: 'AAS-Pro Basic Edition (parent coordination algorithm; separately licensed by the same author)'

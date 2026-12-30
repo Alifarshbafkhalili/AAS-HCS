@@ -1,0 +1,4 @@
+# AAS-HCS Core is stdlib-only: no hard dependencies.
+# matplotlib is OPTIONAL — used only for charts and the HTML report
+# images. Without it, SQLite/CSV/JSON outputs are still produced.
+matplotlib>=3.5 ; optional

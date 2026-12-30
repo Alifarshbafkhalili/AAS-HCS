@@ -1,0 +1,214 @@
+AAS-HCS PROPRIETARY LICENSE
+Copyright (c) 2026 Ali Farshbaf Khalili. All rights reserved.
+Project: AAS-HCS Core 0.1.2
+Rights holder: Ali Farshbaf Khalili
+Organization: Farabod Gostaran Atlas Accelerator
+Contact: alifarshbafkhalili@gmail.com
+
+LANGUAGE: This license is provided in English, Simplified Chinese, Persian,
+Russian and Arabic. The English text is the primary reference in case of
+material inconsistency, subject to applicable law.
+
+[ENGLISH]
+1. OWNERSHIP
+AAS-HCS, including source code, architecture, algorithms, documentation,
+design and associated materials, is the proprietary intellectual work of
+Ali Farshbaf Khalili, developed under the name Farabod Gostaran Atlas
+Accelerator. All rights are reserved unless expressly granted in writing.
+
+2. PUBLIC ACCESS
+Public availability is for project visibility and inspection only.
+Repository access, viewing, downloading, forking or citation does not itself
+grant permission to use, run, reproduce, modify, adapt, distribute, publish,
+sublicense, integrate, deploy or commercially exploit AAS-HCS. This clause
+does not override the hosting platform's technical terms.
+
+3. PRIOR WRITTEN PERMISSION
+Every use requires prior explicit written authorization from Ali Farshbaf
+Khalili. This includes personal, educational, academic, research, testing,
+execution, benchmarking, copying, modification, derivative works,
+integration, redistribution, and organizational, industrial, governmental
+or commercial use. No permission is implied by silence, publication,
+repository access or citation.
+
+4. ATTRIBUTION
+Every authorized use must retain and display:
+"Developed by Farabod Gostaran Atlas Accelerator — Ali Farshbaf Khalili."
+Persian: «توسعه‌یافته توسط شتاب‌دهنده فرا بُعد گستران اطلس — علی فرشباف خلیلی»
+Attribution is mandatory and does not replace written permission.
+
+5. CITATION
+Any paper, report, presentation or research output resulting from authorized
+use must cite AAS-HCS and acknowledge its rights holder and organization.
+State the software version and, where relevant, the simulation seed and
+configuration. Citation does not grant permission.
+
+6. MODIFICATIONS AND CONTRIBUTIONS
+Modification, adaptation, extension, integration or derivative development
+requires prior written permission. Pull requests, patches and contributions
+are not automatically accepted or licensed for incorporation; a prior
+written agreement is required. Modified versions may not be presented as
+official AAS-HCS releases without written approval.
+
+7. REDISTRIBUTION AND COMMERCIAL USE
+Redistribution, sublicensing, resale, service hosting or other exploitation
+requires explicit written permission. Industrial, commercial, institutional,
+governmental and production deployments also require a separate written
+agreement defining scope and conditions.
+
+8. NAME AND AFFILIATION
+AAS-HCS, Ali Farshbaf Khalili and Farabod Gostaran Atlas Accelerator may not
+be used to imply endorsement, certification, partnership or official
+affiliation without prior written permission.
+
+9. AAS-PRO
+AAS-Pro is a separate project under independent rights and licensing.
+This license grants no rights to AAS-Pro or its source code. The AAS-HCS
+adapter contract does not mean operational AAS-Pro integration is complete.
+
+10. DISCLAIMER
+AAS-HCS is provided "AS IS", without warranties to the maximum extent
+permitted by applicable law. No guarantee is made as to accuracy,
+reliability, fitness for purpose or results. Liability limitations apply
+only to the extent permitted by law.
+
+11. PERMISSION REQUESTS
+Contact: Ali Farshbaf Khalili, Farabod Gostaran Atlas Accelerator
+Email: alifarshbafkhalili@gmail.com
+
+ALL RIGHTS RESERVED. No rights are granted except those expressly
+authorized in writing by the rights holder.
+
+[简体中文]
+AAS-HCS 专有许可协议。版权所有 © 2026 Ali Farshbaf Khalili。保留所有权利。
+1. 所有权：AAS-HCS 的源代码、架构、算法、文档、设计及相关材料均为
+Ali Farshbaf Khalili 的专有知识产权，由 Farabod Gostaran Atlas
+Accelerator 名义开发。除非权利人书面明确授权，所有权利均予保留。
+2. 公开访问：公开仓库仅用于项目展示和查看。访问、浏览、下载、fork
+或引用本身不授予运行、使用、复制、修改、分发、集成、部署或商业利用
+AAS-HCS 的许可。本条不取代托管平台的技术条款。
+3. 事先书面许可：任何个人、教育、学术、研究、测试、运行、复制、
+修改、衍生开发、集成、再分发、组织、工业、政府或商业用途，均须事先
+取得 Ali Farshbaf Khalili 的明确书面许可。沉默、公开发布、访问或引用
+均不构成许可。
+4. 署名：每次获准使用均须保留并展示：
+"Developed by Farabod Gostaran Atlas Accelerator — Ali Farshbaf Khalili."
+波斯语署名：「توسعه‌یافته توسط شتاب‌دهنده فرا بُعد گستران اطلس — علی فرشباف خلیلی」
+署名不能替代书面许可。
+5. 引用：经授权使用产生的论文、报告、演示或研究成果必须引用 AAS-HCS，
+注明权利人和组织，并在适用时注明版本、seed 和配置。引用不授予许可。
+6. 修改与贡献：修改、扩展、集成和衍生开发须事先书面授权。Pull Request、
+补丁或贡献不会自动被接受；须另行书面约定。未经批准不得称为官方版本。
+7. 再分发和商业使用：再分发、转售、再许可、服务托管及其他利用须获
+书面许可；工业、商业、机构、政府和生产部署还须另签协议。
+8. 名称：未经书面许可，不得暗示项目、作者或组织对某事予以认可、
+认证、合作或官方背书。
+9. AAS-Pro：AAS-Pro 是独立项目，适用独立许可。本许可不授予 AAS-Pro
+权利；适配器接口不代表已完成实际集成。
+10. 免责声明：在法律允许范围内，软件按“现状”提供，不作准确性、
+可靠性、适用性或结果保证。
+11. 联系：Ali Farshbaf Khalili，Farabod Gostaran Atlas Accelerator，
+alifarshbafkhalili@gmail.com。保留所有权利。
+
+[فارسی]
+مجوز اختصاصی AAS-HCS — حق نشر © ۲۰۲۶ علی فرشباف خلیلی. تمامی حقوق محفوظ است.
+۱. مالکیت: کد منبع، معماری، الگوریتم‌ها، مستندات، طراحی و مواد مرتبط AAS-HCS
+اثر فکری اختصاصی علی فرشباف خلیلی است که با نام شتاب‌دهنده فرا بُعد گستران اطلس
+توسعه یافته است. همه حقوق محفوظ است مگر با اجازه کتبی صریح.
+۲. دسترسی عمومی: عمومی‌بودن مخزن فقط برای معرفی و مشاهده پروژه است. دسترسی،
+مشاهده، دانلود، Fork یا ارجاع، مجوز اجرا، استفاده، تکثیر، اصلاح، توزیع،
+یکپارچه‌سازی، استقرار یا بهره‌برداری تجاری نیست و شرایط فنی میزبان را لغو نمی‌کند.
+۳. اجازه قبلی: هر نوع استفاده، از جمله شخصی، آموزشی، دانشگاهی، پژوهشی، آزمایش،
+اجرا، ارزیابی، کپی، اصلاح، توسعه مشتق، یکپارچه‌سازی، بازتوزیع و کاربرد سازمانی،
+صنعتی، دولتی یا تجاری، نیازمند اجازه صریح و کتبی قبلی از علی فرشباف خلیلی است.
+سکوت، انتشار عمومی، دسترسی یا ارجاع هیچ اجازه‌ای ایجاد نمی‌کند.
+۴. انتساب: در هر استفاده مجاز، عبارت زیر باید حفظ و درج شود:
+«توسعه‌یافته توسط شتاب‌دهنده فرا بُعد گستران اطلس — علی فرشباف خلیلی»
+"Developed by Farabod Gostaran Atlas Accelerator — Ali Farshbaf Khalili."
+انتساب جایگزین اجازه کتبی نیست.
+۵. ارجاع: مقاله، گزارش، ارائه یا خروجی پژوهشی حاصل از استفاده مجاز باید به
+AAS-HCS ارجاع دهد و مالک و سازمان را معرفی کند؛ نسخه، seed و پیکربندی مرتبط
+نیز درج شود. ارجاع مجوز استفاده نیست.
+۶. اصلاح و مشارکت: اصلاح، توسعه، یکپارچه‌سازی و اثر مشتق نیازمند اجازه کتبی قبلی
+است. Pull Request و Patch خودکار پذیرفته یا مجاز نمی‌شوند و توافق کتبی جداگانه
+لازم است. نسخه اصلاح‌شده بدون تأیید نباید رسمی معرفی شود.
+۷. بازتوزیع و کاربرد تجاری: بازتوزیع، فروش، مجوز فرعی، میزبانی خدماتی و هر نوع
+بهره‌برداری نیازمند اجازه کتبی است؛ استقرار صنعتی، تجاری، نهادی، دولتی و عملیاتی
+نیز توافق جداگانه می‌خواهد.
+۸. نام و هویت: استفاده القاکننده تأیید، گواهی، مشارکت یا وابستگی رسمی به نام
+AAS-HCS، علی فرشباف خلیلی یا شتاب‌دهنده بدون اجازه کتبی ممنوع است.
+۹. AAS-Pro: پروژه‌ای مستقل با مجوز جداگانه است؛ این مجوز حقی نسبت به آن نمی‌دهد.
+وجود رابط آداپتور به معنای اتصال عملیاتی کامل نیست.
+۱۰. سلب ضمانت: نرم‌افزار در حدود مجاز قانون «همان‌گونه که هست» ارائه می‌شود و
+ضمانتی درباره دقت، قابلیت اتکا، تناسب یا نتایج ندارد.
+۱۱. درخواست مجوز: علی فرشباف خلیلی، شتاب‌دهنده فرا بُعد گستران اطلس،
+alifarshbafkhalili@gmail.com. تمامی حقوق محفوظ است.
+
+[РУССКИЙ]
+ПРОПРИЕТАРНАЯ ЛИЦЕНЗИЯ AAS-HCS. © 2026 Ali Farshbaf Khalili. Все права защищены.
+1. Права: исходный код, архитектура, алгоритмы, документация, дизайн и материалы
+AAS-HCS являются исключительной интеллектуальной собственностью Ali Farshbaf
+Khalili и разработаны под именем Farabod Gostaran Atlas Accelerator.
+2. Публичный доступ: репозиторий открыт только для ознакомления. Просмотр,
+загрузка, fork или цитирование сами по себе не дают права запускать, использовать,
+копировать, изменять, распространять, интегрировать, внедрять или коммерчески
+эксплуатировать AAS-HCS. Условия платформы этим пунктом не отменяются.
+3. Разрешение: любое использование — личное, образовательное, академическое,
+исследовательское, тестовое, копирование, изменение, производные работы,
+интеграция, распространение, промышленное, государственное или коммерческое —
+требует предварительного явного письменного разрешения Ali Farshbaf Khalili.
+Молчание, публикация, доступ или цитирование не означают разрешения.
+4. Атрибуция: при каждом разрешённом использовании необходимо указывать:
+"Developed by Farabod Gostaran Atlas Accelerator — Ali Farshbaf Khalili."
+Персидский вариант: «توسعه‌یافته توسط شتاب‌دهنده فرا بُعد گستران اطلس — علی فرشباف خلیلی».
+Атрибуция не заменяет письменное разрешение.
+5. Цитирование: публикации и отчёты по разрешённому использованию должны
+цитировать AAS-HCS, указывать правообладателя и организацию, версию, а при
+необходимости seed и конфигурацию. Цитирование не даёт права использования.
+6. Изменения и вклады: модификация, расширение, интеграция и производные работы
+требуют письменного разрешения. Pull Request и патчи не принимаются автоматически;
+нужно отдельное письменное соглашение. Изменённая версия не является официальной
+без одобрения.
+7. Распространение и коммерция: распространение, перепродажа, сублицензия,
+хостинг и иная эксплуатация требуют письменного разрешения; внедрение также
+требует отдельного соглашения.
+8. Названия: нельзя создавать впечатление одобрения, сертификации, партнёрства
+или официальной связи с AAS-HCS, автором или организацией без разрешения.
+9. AAS-Pro: отдельный проект с отдельной лицензией; эта лицензия не даёт прав
+на AAS-Pro. Наличие адаптера не означает завершённую интеграцию.
+10. Отказ от гарантий: ПО предоставляется «КАК ЕСТЬ» в пределах применимого
+права, без гарантий точности, надёжности, пригодности или результатов.
+11. Запросы: Ali Farshbaf Khalili, Farabod Gostaran Atlas Accelerator,
+alifarshbafkhalili@gmail.com. Все права защищены.
+
+[العربية]
+ترخيص AAS-HCS الخاص. حقوق النشر © 2026 علي فرشباف خليلي. جميع الحقوق محفوظة.
+1. الملكية: الشيفرة والبنية والخوارزميات والوثائق والتصميم والمواد المرتبطة
+بـ AAS-HCS ملكية فكرية حصرية لعلي فرشباف خليلي، وطُوّرت باسم
+Farabod Gostaran Atlas Accelerator.
+2. الإتاحة العامة: المستودع متاح للتعريف والاطلاع فقط. ولا يمنح التصفح أو التنزيل
+أو fork أو الاستشهاد إذناً بالتشغيل أو الاستخدام أو النسخ أو التعديل أو التوزيع
+أو الدمج أو النشر التشغيلي أو الاستغلال التجاري. ولا يلغي هذا شروط منصة الاستضافة.
+3. الإذن المسبق: يتطلب كل استخدام، شخصياً أو تعليمياً أو أكاديمياً أو بحثياً أو
+اختبارياً أو تشغيلياً أو تجارياً أو صناعياً أو حكومياً، إذناً كتابياً صريحاً
+ومسبقاً من Ali Farshbaf Khalili. ولا ينشأ الإذن من الصمت أو النشر أو الوصول أو
+الاستشهاد.
+4. الإسناد: يجب في كل استخدام مصرح به إظهار:
+"Developed by Farabod Gostaran Atlas Accelerator — Ali Farshbaf Khalili."
+وبالفارسية: «توسعه‌یافته توسط شتاب‌دهنده فرا بُعد گستران اطلس — علی فرشباف خلیلی».
+الإسناد لا يحل محل الإذن الكتابي.
+5. الاستشهاد: يجب على المنشورات والتقارير الناتجة عن استخدام مصرح به الاستشهاد
+بـ AAS-HCS وذكر صاحب الحقوق والمنظمة والإصدار، وseed والإعدادات عند الاقتضاء.
+ولا يمنح الاستشهاد حق الاستخدام.
+6. التعديلات والمساهمات: تتطلب التعديلات والدمج والأعمال المشتقة إذناً كتابياً
+مسبقاً. ولا تُقبل طلبات السحب أو الرقع تلقائياً؛ ويلزم اتفاق كتابي منفصل.
+7. إعادة التوزيع والتجارة: تتطلب إعادة التوزيع وإعادة البيع والترخيص من الباطن
+والاستضافة والاستغلال إذناً كتابياً؛ كما يتطلب النشر اتفاقاً منفصلاً.
+8. الأسماء: لا يجوز الإيحاء بالتأييد أو الاعتماد أو الشراكة أو الانتماء الرسمي
+باستخدام أسماء المشروع أو المؤلف أو المنظمة دون إذن كتابي.
+9. AAS-Pro: مشروع مستقل بترخيص مستقل؛ لا يمنح هذا الترخيص حقوقاً فيه. ووجود
+واجهة adapter لا يعني اكتمال التكامل التشغيلي.
+10. إخلاء المسؤولية: يقدم البرنامج «كما هو» دون ضمانات، إلى الحد الذي يسمح به
+القانون المعمول به.
+11. الطلبات: Ali Farshbaf Khalili، Farabod Gostaran Atlas Accelerator،
+alifarshbafkhalili@gmail.com. جميع الحقوق محفوظة.
